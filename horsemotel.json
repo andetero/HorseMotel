@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:47:53Z",
-  "count": 918,
+  "generated": "2026-11-30T23:30:24Z",
+  "count": 919,
   "listings": [
     {
       "id": "horsemotel-2cc81afaa8",
@@ -9527,6 +9527,26 @@
       "description": "3 Cabins available nn site. 6 stalls- each stall Includes paddock space. Round pen usage. Trailer parking - but no camping. Campground .02 of a mile away. Your beach riding dreams come true as you bring your own horse and ride the Cape Hatteras National Seashore. Check off your bucket list experience. Location notes: Cape Hatteras, North Carolina- Or commonly known as The Outer Banks. The facility sits one mile from the beach. Bring your horse and ride the Cape Hatteras National Seashore and our maritime forest.",
       "photoURLs": ["https://www.horsemotel.com/ZP-SugarRidge1Big.jpg", "https://www.horsemotel.com/ZP-SugarRidge2Big.jpg"],
       "isVerified": true
+    },
+    {
+      "id": "horsemotel-4b29c1f454",
+      "name": "The Camp at Morgan Meadows",
+      "location": "234 Pigeon Ford Road, Canton , NC 28716",
+      "address": "234 Pigeon Ford Road, Canton , NC 28716",
+      "city": "Canton",
+      "state": "NC",
+      "country": "",
+      "latitude": 35.5482788,
+      "longitude": -82.8523564,
+      "hookups": ["Electric", "Water", "Sewer", "Full Hookups"],
+      "accommodations": ["Paddocks", "RV Hookups", "WiFi", "Trails"],
+      "phone": "828-508-6285",
+      "email": "campatmorganmeadows@gmail.com",
+      "website": "https://campatmorganmeadows.com",
+      "sourceUrl": "https://www.horsemotel.com/NorthCarolina.html",
+      "description": "Conveniently located just two minutes off I-40 at Exit 31, The Camp at Morgan Meadows offers a peaceful, secluded retreat for both horses and their traveling companions. Spacious 50' x 50' paddocks with water provided allow your horses to rest comfortably while you enjoy our large, wooded RV campsites featuring full hookups (water, sewer, and electric), fire pits, picnic tables, and Wi-Fi. Enjoy scenic walking trails, mountain views, and a beautiful creekside deck. Although the campground feels tucked away from it all, everyday conveniences are just minutes away, including a full-service Ingles supermarket/pharmacy, gas and diesel fuel, local restaurants, and fast-food options. Location notes: Canton, NC",
+      "photoURLs": ["https://www.horsemotel.com/ZP-TheCamp1Big.jpg", "https://www.horsemotel.com/ZP-TheCamp2Big.jpg", "https://www.horsemotel.com/ZP-TheCamp3Big.jpg"],
+      "isVerified": false
     },
     {
       "id": "horsemotel-c79214746b",
