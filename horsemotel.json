@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T23:30:24Z",
+  "generated": "2026-12-02T08:05:52Z",
   "count": 919,
   "listings": [
     {
@@ -3385,6 +3385,26 @@
       "isVerified": false
     },
     {
+      "id": "horsemotel-b0aed038d0",
+      "name": "Brooksville, Florida, Spotted Dance Ranch",
+      "location": "29384 Wildlife Lane, Brooksville , FL 34602",
+      "address": "29384 Wildlife Lane, Brooksville , FL 34602",
+      "city": "Brooksville",
+      "state": "FL",
+      "country": "",
+      "latitude": 28.533288,
+      "longitude": -82.2557682,
+      "hookups": ["30A", "Electric", "Water"],
+      "accommodations": ["Stalls", "Paddocks", "RV Hookups", "Wash Rack"],
+      "phone": "352-442-2737 or 813-482-4028",
+      "email": "kymrouse@att.net",
+      "website": "http://www.spotteddanceranch.com",
+      "sourceUrl": "https://www.horsemotel.com/A1MobilePages/A3MobileFloridaSpotted.html",
+      "description": "Cottage that can sleep up to four, trailer hookups (30-amp electric and water), covered stalls (10' x 10', 10' x 20', 12' x 14'), paddocks, stall/paddock combinations, water, wash racks. Location notes: Just west of I-75 at Exit 301. After getting off at Exit 301, take Highway 50/Cortez Blvd. west for 2 miles to High Corner Road, turn right onto High Corner Road and head north, after about a mile, curve to the right onto paved Wildlife Lane, after about a mile, turn right onto private Fannin Hill Road, our driveway is the first one on the right. Do NOT use GPS to get to our ranch; it will take you down small dirt roads not suitable for horse trailers!",
+      "photoURLs": [],
+      "isVerified": true
+    },
+    {
       "id": "horsemotel-af95f59702",
       "name": "Coastal Haven Stables, Caren Martino",
       "location": "9346 State Highway 20 W, Freeport , FL 32439",
@@ -3722,26 +3742,6 @@
       "sourceUrl": "https://www.horsemotel.com/Florida.html",
       "description": "Hookups, stalls, pasture and turnouts. Covered arena and trails to ride on. Wash racks. One bedroom apartment with bathroom and shower. Kitchen and eating area available. Wifi. Location notes: 15 minutes north of I-10 in Defuniak Springs, FL. Quiet farm in the country. 45 miles to beautiful beaches. 15 minutes from eating establishments and shopping.",
       "photoURLs": ["https://www.horsemotel.com/ZP-PandV1Big.jpg", "https://www.horsemotel.com/ZP-PandV2Big.jpg", "https://www.horsemotel.com/ZP-PandV3Big.jpg", "https://www.horsemotel.com/ZP-PandV4Big.jpg", "https://www.horsemotel.com/ZP-PandV5Big.jpg", "https://www.horsemotel.com/ZP-PandV6Big.jpg"],
-      "isVerified": true
-    },
-    {
-      "id": "horsemotel-b0aed038d0",
-      "name": "Spotted Dance Ranch, John Holzwart and, Kym Rouse Holzwart",
-      "location": "29384 Wildlife Lane, Brooksville , FL 34602",
-      "address": "29384 Wildlife Lane, Brooksville , FL 34602",
-      "city": "Brooksville",
-      "state": "FL",
-      "country": "",
-      "latitude": 28.533288,
-      "longitude": -82.2557682,
-      "hookups": ["30A", "Electric", "Water"],
-      "accommodations": ["Stalls", "Paddocks", "RV Hookups", "Wash Rack"],
-      "phone": "352-442-2737\nor\n813-482-4028",
-      "email": "kymrouse@att.net",
-      "website": "http://www.spotteddanceranch.com",
-      "sourceUrl": "https://www.horsemotel.com/Florida.html",
-      "description": "Cottage that can sleep up to four, trailer hookups (30-amp electric and water), covered stalls (10' x 10', 10' x 20', 12' x 14'), paddocks, stall/paddock combinations, water, wash racks. Location notes: Just west of I-75 at Exit 301. After getting off at Exit 301, take Highway 50/Cortez Blvd. west for 2 miles to High Corner Road, turn right onto High Corner Road and head north, after about a mile, curve to the right onto paved Wildlife Lane, after about a mile, turn right onto private Fannin Hill Road, our driveway is the first one on the right. Do NOT use GPS to get to our ranch; it will take you down small dirt roads not suitable for horse trailers!",
-      "photoURLs": ["https://www.horsemotel.com/ZP-SpottedDance2Big.jpg", "https://www.horsemotel.com/ZP-SpottedDance4.jpg", "https://www.horsemotel.com/ZP-SpottedDance3Big.jpg", "https://www.horsemotel.com/ZP-SpottedDance5.jpg", "https://www.horsemotel.com/ZP-SpottedDance1Big.jpg", "https://www.horsemotel.com/ZP-SpottedDance6.jpg"],
       "isVerified": true
     },
     {
@@ -8468,26 +8468,6 @@
       "isVerified": false
     },
     {
-      "id": "horsemotel-d9bd0ff483",
-      "name": "Beaverhead Inn & RV",
-      "location": "111 Bailey St, Lima , MT 59739",
-      "address": "111 Bailey St, Lima , MT 59739",
-      "city": "Lima",
-      "state": "MT",
-      "country": "",
-      "latitude": 44.6332329,
-      "longitude": -112.5921058,
-      "hookups": [],
-      "accommodations": ["Paddocks"],
-      "phone": "406-276-3535",
-      "email": "beaverheadinnandrv@gmail.com",
-      "website": "https://Beaverheadinnandrv.com/",
-      "sourceUrl": "https://www.horsemotel.com/Montana.html",
-      "description": "We currently have 2 horse corrals $25 each/night, water trough and hose available. 3-4 horses can fit in a pen, however would recommend just 2, you know your horses and how they’ll do. Call ahead to reserve your space 406-276-3535. We are an inn so we have rooms for you to stay as well. We hope to become a go-to stop on your journey! Beaverheadinnandrv.com. Location notes: 111 Bailey St Lima, MT 59739. Just off interstate 15, exit #15. Check in at the lobby and you can park right next to the corrals",
-      "photoURLs": ["https://www.horsemotel.com/ZP-Beaverhead1Big.jpg", "https://www.horsemotel.com/ZP-Beaverhead4Big.jpg", "https://www.horsemotel.com/ZP-Beaverhead2Big.jpg", "https://www.horsemotel.com/ZP-Beaverhead3Big.jpg"],
-      "isVerified": false
-    },
-    {
       "id": "horsemotel-aec2fe0f37",
       "name": "Cornerstone Equine, LLC",
       "location": "787 Storm View Road, Butte, MT 59701",
@@ -8683,7 +8663,7 @@
       "email": "smartestbull@gmail.com",
       "website": "https://hummingbirdranch.llc/",
       "sourceUrl": "https://www.horsemotel.com/Montana.html",
-      "description": "ATTENTION HRLLC GUEST TRAVELERS TO CANADA** - Schedule your border crossing veterinary check at our facility BEFORE you load your friends. 3 12' x 14' stalls with attached runways and automatic waterer. 3 90' x 65' outdoor electric rope pens with loafing sheds and automatic waterers. 90' x 150' outdoor arena and 100' x 65' indoor arena that is well lit (no spooky shadows). Space for 2 LQ trailers. Electric extension cord can be used for trailer electricity. Wash rack with portable water heater available with permission. Hay and shavings available for purchase. LP gas grill available for use under our 14' x 22' gazebo. The Hummingbird Ranch, LLC is an excellent choice for a stay before or after the Canadian border crossings or if you want your equine partner to really relax before and during the big rodeos. Across the street from the Scratchgravel Hills BLM area that offers 64 trails to ride. Truly stunning views from the hills! In God we trust but all others pay with cash, card, or Venmo. Experienced trainer on site. Location notes: Conveniently located by Helena, just off of I-15, 4 miles north of the Lewis and Clark Fairgrounds. Choose between exit 194 or exit 200 off of I-15 to get to us. Close to hotels, restaurants, groceries, farm and hardware stores, and nightly entertainment.",
+      "description": "ATTENTION HRLLC GUEST TRAVELERS TO CANADA** - Schedule your border crossing veterinary check at our facility BEFORE you load your friends. 3 12' x 14' stalls with attached runways and automatic waterer. 3 90' x 65' outdoor electric rope pens with loafing sheds and automatic waterers. 90' x 150' outdoor arena and 100' x 65' indoor arena that is well lit (no spooky shadows). Space for 2 LQ trailers. Electric extension cord can be used for trailer electricity. Wash rack with portable water heater available with permission. Hay and shavings available for purchase. LP gas grill available for use under our 14' x 22' gazebo. The Hummingbird Ranch, LLC is an excellent choice for a stay before or after the Canadian border crossings or if you want your equine partner to really relax before and during the big rodeos. Across the street from the Scratchgravel Hills BLM area that offers 64 trails to ride. Truly stunning views from the hills! In God we trust but all others pay with cash, card, or Venmo. Experienced trainer on site. Stalls require minimum 24 hour reservation. Location notes: Conveniently located by Helena, just off of I-15, 4 miles north of the Lewis and Clark Fairgrounds. Choose between exit 194 or exit 200 off of I-15 to get to us. Close to hotels, restaurants, groceries, farm and hardware stores, and nightly entertainment.",
       "photoURLs": ["https://www.horsemotel.com/ZP-Hummingbird1Big.jpg", "https://www.horsemotel.com/ZP-Hummingbird2Big.jpg", "https://www.horsemotel.com/ZP-Hummingbird3Big.jpg", "https://www.horsemotel.com/ZP-Hummingbird4Big.jpg", "https://www.horsemotel.com/ZP-Hummingbird5Big.jpg", "https://www.horsemotel.com/ZP-Hummingbird6Big.jpg"],
       "isVerified": true
     },
@@ -8706,6 +8686,26 @@
       "description": "Standard pasture stay (no hookups) - Perfect for travelers who just need a safe place to park and pasture for their horses. Overnight (1 night): $35, add l horse (per night): $10. Weekly stay (7 nights): $200. Extended stay (14 nights): $350. Includes: pasture area, water trough for horses, quiet, rural setting in Lake County near the Mission Mountains. Full Hookup Stay (Water, Sewer & Electric) - For rigs that need full service while you rest and refresh. Overnight (1 night): $60, add’l horse (per night): $10, Weekly stay (7 nights): $350, Extended stay (14 nights): $600. Includes: water, sewer & electric hook-ups, pasture area with water trough, spacious parking for your trailer, peaceful countryside near Polson. Optional add-ons: Extra pasture time (per day): $10, late arrival/early check-in (when available): $10. Welcome to our Horse Hotel, a quiet and convenient overnight stop designed for travelers on four wheels and four hooves. This cozy setup offers water, sewer, and electric hookups for your trailer, making your stay easy and stress-free. Your horses will have access to a small, well-kept pasture along with a dedicated water trough to keep them comfortable and hydrated. The peaceful rural setting gives both you and your animals a safe place to rest after a long day on the road, with plenty of open space and Montana scenery to enjoy. This is a simple, practical stop for equestrians passing through: full hookups for your trailer and a safe pasture for your horses, all in one spot. Location notes: Located in Lake County, Montana, just outside Polson, this property rests in a quiet rural setting near the Mission Mountains. The landscape is open and spacious, framed by big Montana skies and rolling pastureland, offering a calm and scenic backdrop for your stay. Though tucked away from the bustle, you are still only a short drive from Polson and the shores of Flathead Lake.",
       "photoURLs": ["https://www.horsemotel.com/ZP-KingsGrace1Big.jpg", "https://www.horsemotel.com/ZP-KingsGrace2Big.jpg", "https://www.horsemotel.com/ZP-KingsGrace3Big.jpg", "https://www.horsemotel.com/ZP-KingsGrace4Big.jpg"],
       "isVerified": true
+    },
+    {
+      "id": "horsemotel-d9bd0ff483",
+      "name": "Lima, Montana, Beaverhead Inn & RV",
+      "location": "111 Bailey St, Lima , MT 59739",
+      "address": "111 Bailey St, Lima , MT 59739",
+      "city": "Lima",
+      "state": "MT",
+      "country": "",
+      "latitude": 44.6332329,
+      "longitude": -112.5921058,
+      "hookups": [],
+      "accommodations": ["Paddocks"],
+      "phone": "406-276-3535",
+      "email": "beaverheadinnandrv@gmail.com",
+      "website": "https://Beaverheadinnandrv.com/",
+      "sourceUrl": "https://www.horsemotel.com/A1MobilePages/A3MobileMontanaBeaverhead.html",
+      "description": "We currently have 2 horse corrals $25 each/night, water trough and hose available. 3-4 horses can fit in a pen, however would recommend just 2, you know your horses and how they’ll do. Call ahead to reserve your space 406-276-3535. We are an inn so we have rooms for you to stay as well. We hope to become a go-to stop on your journey! Beaverheadinnandrv.com. Location notes: 111 Bailey St Lima, MT 59739. Just off interstate 15, exit #15. Check in at the lobby and you can park right next to the corrals",
+      "photoURLs": [],
+      "isVerified": false
     },
     {
       "id": "horsemotel-e69dfd1a36",
@@ -9544,7 +9544,7 @@
       "email": "campatmorganmeadows@gmail.com",
       "website": "https://campatmorganmeadows.com",
       "sourceUrl": "https://www.horsemotel.com/NorthCarolina.html",
-      "description": "Conveniently located just two minutes off I-40 at Exit 31, The Camp at Morgan Meadows offers a peaceful, secluded retreat for both horses and their traveling companions. Spacious 50' x 50' paddocks with water provided allow your horses to rest comfortably while you enjoy our large, wooded RV campsites featuring full hookups (water, sewer, and electric), fire pits, picnic tables, and Wi-Fi. Enjoy scenic walking trails, mountain views, and a beautiful creekside deck. Although the campground feels tucked away from it all, everyday conveniences are just minutes away, including a full-service Ingles supermarket/pharmacy, gas and diesel fuel, local restaurants, and fast-food options. Location notes: Canton, NC",
+      "description": "Conveniently located just two minutes off I-40 at Exit 31, The Camp at Morgan Meadows offers a peaceful, secluded retreat for both horses and their traveling companions. Spacious 50' x 50' paddocks with water provided allow your horses to rest comfortably while you enjoy our large, wooded RV campsites featuring full hookups (water, sewer, and electric), fire pits, picnic tables, and Wi-Fi. Enjoy scenic walking trails, mountain views, and a beautiful creekside deck. Although the campground feels tucked away from it all, everyday conveniences are just minutes away, including a full-service Ingles supermarket/pharmacy, gas and diesel fuel, local restaurants, and fast-food options. Please book your listing through our website above. Location notes: Canton, NC",
       "photoURLs": ["https://www.horsemotel.com/ZP-TheCamp1Big.jpg", "https://www.horsemotel.com/ZP-TheCamp2Big.jpg", "https://www.horsemotel.com/ZP-TheCamp3Big.jpg"],
       "isVerified": false
     },
@@ -10605,7 +10605,7 @@
       "website": "",
       "sourceUrl": "https://www.horsemotel.com/NewMexico.html",
       "description": "Indoor 12 x 12 box stalls, outdoor pens, round pen, roping arena, bunkhouse. Location notes: Grants, N.M. Exit 81 South. Go south on highway 53, mile marker 79, turn right on El Gallo Rd, 2nd entry on the right (horse statue at gate). Call if you need assistance.",
-      "photoURLs": [],
+      "photoURLs": ["https://www.horsemotel.com/ZP-Slash1Big.jpg"],
       "isVerified": false
     },
     {
@@ -11809,26 +11809,6 @@
       "isVerified": false
     },
     {
-      "id": "horsemotel-75b6ba9e7e",
-      "name": "Felker Arena, Staci Felker",
-      "location": "105074 N. 3770 Road, Okemah , OK 74859",
-      "address": "105074 N. 3770 Road, Okemah , OK 74859",
-      "city": "Okemah",
-      "state": "OK",
-      "country": "",
-      "latitude": 35.430806,
-      "longitude": -96.299495,
-      "hookups": ["30A", "50A", "Electric"],
-      "accommodations": ["Stalls", "RV Hookups"],
-      "phone": "580-334-7712",
-      "email": "stacifelker@gmail.com",
-      "website": "",
-      "sourceUrl": "https://www.horsemotel.com/Oklahoma.html",
-      "description": "Near I-40 on an easily accessible, paved road in Okemah, OK! Our facility provides a clean and safe rest stop for horses and horse owners passing through the state. We offer 10' x 10' stalls and both overnight and long term horse boarding options. We also offer 30 and 50 amp camper hookups. $50/ night per horse. $50/ night for camper hookup. Give us a call to book your spot today! Location notes: 4.6 miles north of I-40 at the Okemah exit.",
-      "photoURLs": ["https://www.horsemotel.com/ZP-Felker1Big.jpg", "https://www.horsemotel.com/ZP-Felker2Big.jpg", "https://www.horsemotel.com/ZP-Felker3Big.jpg", "https://www.horsemotel.com/ZP-Felker4Big.jpg", "https://www.horsemotel.com/ZP-Felker5Big.jpg", "https://www.horsemotel.com/ZP-Felker6Big.jpg"],
-      "isVerified": false
-    },
-    {
       "id": "horsemotel-75777447aa",
       "name": "Guthrie, Oklahoma, Suncatcher Ranch, LLC",
       "location": "9301 S Westminster Road, Guthrie, OK 73044",
@@ -12028,6 +12008,26 @@
       "photoURLs": ["https://www.horsemotel.com/ZP-NewHarmony1Big.jpg", "https://www.horsemotel.com/ZP-NewHarmony2Big.jpg", "https://www.horsemotel.com/ZP-NewHarmony3Big.jpg"],
       "isVerified": true,
       "statusNotice": "We offer our facility as a refuge for natural disaster evacuees."
+    },
+    {
+      "id": "horsemotel-75b6ba9e7e",
+      "name": "Okemanh, Oklahoma, Felker Arena",
+      "location": "105074 N. 3770 Road, Okemah , OK 74859",
+      "address": "105074 N. 3770 Road, Okemah , OK 74859",
+      "city": "Okemah",
+      "state": "OK",
+      "country": "",
+      "latitude": 35.430806,
+      "longitude": -96.299495,
+      "hookups": ["30A", "50A", "Electric"],
+      "accommodations": ["Stalls", "RV Hookups"],
+      "phone": "580-334-7712",
+      "email": "stacifelker@gmail.com",
+      "website": "",
+      "sourceUrl": "https://www.horsemotel.com/A1MobilePages/A3MobileOklahomaFelker.html",
+      "description": "Near I-40 on an easily accessible, paved road in Okemah, OK! Our facility provides a clean and safe rest stop for horses and horse owners passing through the state. We offer 10' x 10' stalls and both overnight and long term horse boarding options. We also offer 30 and 50 amp camper hookups. $35/ night per horse. $35/ night for camper hookup. Give us a call to book your spot today! Location notes: 4.6 miles north of I-40 at the Okemah exit.",
+      "photoURLs": [],
+      "isVerified": false
     },
     {
       "id": "horsemotel-4c860eaa14",
