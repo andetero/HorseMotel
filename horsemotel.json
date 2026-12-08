@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T23:55:23Z",
-  "count": 918,
+  "generated": "2026-12-08T22:02:29Z",
+  "count": 919,
   "listings": [
     {
       "id": "horsemotel-2cc81afaa8",
@@ -2882,6 +2882,26 @@
       "description": "Lost Creek Acres is a family owned and operated multi-discipline equine facility in Bennett, Colorado. We offer both short term and long term boarding as well as daily trailer-in facility use. Facilities include matted, indoor, heated or unheated stalls, outdoor stalls with runs, and loafing sheds with runs. Outdoor arena, indoor arena, and acres of pastures available for turnout and riding. Wash bay available, as well as a big round pen and hot walker. Overnight horse hotel and trailer hookups available. Ownership, Health certificates and negative Coggins test required. Please call us with any questions. Location notes: We are located east of Denver, just one mile south of I-70 at exit 299, only 24 miles from the National Western Complex and only 10 miles from the I-70 and E-470 intersection.",
       "photoURLs": ["https://www.horsemotel.com/ZP-LostCreek1Big.jpg", "https://www.horsemotel.com/ZP-LostCreek2Big.jpg"],
       "isVerified": true
+    },
+    {
+      "id": "horsemotel-3380adac92",
+      "name": "Mile High Horse Ranch, Vanda Werner",
+      "location": "12587 Tomahawk Road, Parker, Colorado 80138",
+      "address": "12587 Tomahawk Road, Parker, Colorado 80138",
+      "city": "",
+      "state": "CO",
+      "country": "",
+      "latitude": 39.5474746,
+      "longitude": -104.7002185,
+      "hookups": ["Electric"],
+      "accommodations": ["Stalls", "RV Hookups", "Big Rig Friendly", "Wash Rack"],
+      "phone": "303-929-0360",
+      "email": "vandaw@comcast.net",
+      "website": "https://milehighhorseranch.com/",
+      "sourceUrl": "https://www.horsemotel.com/Colorado.html",
+      "description": "6 indoor 12' x 12' stalls and 2 seperated 12' x 14' stallion stalls. An outside shed row with 40' runs. Indoor Arena and lunge ring. Wash Rack. Electrical hook up. Colorado Mountain hay for sale. Big enough that a big rig can enter and exit without having to turn around. Coded front gate. Health and Coggins papers on every horse required. Short term boarding available. Bring your own water buckets. Location notes: We are a couple miles from highway C470 which goes west to I-25 and North to I-70. 6 miles from several hotels, motels and restaurants in the town of Parker.",
+      "photoURLs": ["https://www.horsemotel.com/ZP-MileHighBig.jpg"],
+      "isVerified": false
     },
     {
       "id": "horsemotel-26f65aec1d",
