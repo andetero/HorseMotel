@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T22:02:29Z",
-  "count": 919,
+  "generated": "2026-12-10T01:00:45Z",
+  "count": 920,
   "listings": [
     {
       "id": "horsemotel-2cc81afaa8",
@@ -121,6 +121,26 @@
       "description": "31 stall barn, arena, 100 campsites with water and electric that can accommodate large rigs, dump station, large pavilion for events and a general store. The pavilion offers a beautiful fireplace, large gourmet kitchen, men's and ladies' bathrooms with showers. 900 acres of mountainous terrain with approximately 32 miles of well-marked and maintained trails (with more to come!). Camp McClellan Horse Trails Campground will make you feel at home with the southern hospitality that we share. Location notes: Located in historic Anniston, Alabama convenient to shopping and restaurants.",
       "photoURLs": ["https://www.horsemotel.com/ZP-CampMcClellan1Big.jpg", "https://www.horsemotel.com/ZP-CampMcClellan2Big.jpg", "https://www.horsemotel.com/ZP-CampMcClellan3Big.jpg", "https://www.horsemotel.com/ZP-CampMcClellan4Big.jpg", "https://www.horsemotel.com/ZP-CampMcClellan5Big.jpg", "https://www.horsemotel.com/ZP-CampMcClellan6Big.jpg"],
       "isVerified": true
+    },
+    {
+      "id": "horsemotel-11f880f226",
+      "name": "GBA Equine Fitness & Rehab Center, LLC",
+      "location": "2197 COUNTY ROAD 2242, Goshen, AL 36035",
+      "address": "2197 COUNTY ROAD 2242, Goshen, AL 36035",
+      "city": "Goshen",
+      "state": "AL",
+      "country": "",
+      "latitude": 31.6938351,
+      "longitude": -86.0639825,
+      "hookups": ["30A", "50A", "Electric"],
+      "accommodations": ["Stalls", "RV Hookups", "Big Rig Friendly", "Wash Rack", "Lodging"],
+      "phone": "812-701-4235",
+      "email": "GBAFITNESSANDREHAB@GMAIL.COM",
+      "website": "",
+      "sourceUrl": "https://www.horsemotel.com/Alabama.html",
+      "description": "Whether you're attending an event, relocating, or simply making an overnight stop, GBA Equine Fitness & Rehab Center provides a safe, secure, and horse-friendly place to rest and recharge. Our newly constructed (2026) facility is designed to accommodate a variety of needs and everything needed for a stress-free layover or short-term boarding stay. Conveniently located just 15 minutes from Troy University, restaurants, fuel stations, and local amenities. Horse Accommodations: 12 spacious 12' x 14' stalls with bedding included ($35/night) 4 secure 12' x 14' stud stalls 2 oversized 24' x 24' foaling stalls 2 large turnout areas 7 no-contact paddocks (30' x 100') Indoor wash rack with heated water 300' x 200' lighted outdoor arena Alfalfa and Coastal hay available for purchase Trailer & Rig Parking: Large open parking area designed to accommodate oversized horse trailers and large rigs 30-amp and 50-amp electrical hookups available ($30/night) Bunkhouse Accommodations: Located within the main barn, our cozy 2-bedroom bunkhouse is ideal for 1-5 people Bedroom 1 has a Queen bed and Roku TV Bedroom 2 has a Queen bed, a Futon and a Roku TV. Additional amenities include: Full bathroom with shower Kitchenette with full-size refrigerator Keurig coffee maker Microwave Rate: $75/night per bedroom, $10/night per dog Additional Information *Dog-friendly facility *Owner lives on-site *Gated property *24-hour video surveillance *Venmo or cash accepted Health Requirements: For the safety of all horses on the property, current EIA/Coggins and Health Certificates are required prior to arrival. Location notes: 2197 County Road 2242 Goshen, AL 36035",
+      "photoURLs": [],
+      "isVerified": false
     },
     {
       "id": "horsemotel-642b40fb26",
