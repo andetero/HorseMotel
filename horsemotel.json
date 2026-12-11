@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T01:00:45Z",
+  "generated": "2026-12-11T03:34:31Z",
   "count": 920,
   "listings": [
     {
@@ -4827,6 +4827,26 @@
       "isVerified": false
     },
     {
+      "id": "horsemotel-4efdbc72c6",
+      "name": "McCall, Idaho, Warren Wagon Ranch",
+      "location": "53 Chase Drive, McCall , ID 83638",
+      "address": "53 Chase Drive, McCall , ID 83638",
+      "city": "McCall",
+      "state": "ID",
+      "country": "",
+      "latitude": 44.910116,
+      "longitude": -116.100878,
+      "hookups": ["Electric"],
+      "accommodations": ["Stalls", "Paddocks", "RV Hookups", "Wash Rack", "Lodging", "Trails"],
+      "phone": "303-324-9044",
+      "email": "warrenwagonranch@gmail.com",
+      "website": "https://www.warrenwagonranch.com/",
+      "sourceUrl": "https://www.horsemotel.com/A1MobilePages/A3MobileIdahoWarrenWagon.html",
+      "description": "Private, 4-stall barn located on the same fenced ranch property as our Warren Wagon Ranch Airbnb. It is available exclusively to registered Airbnb guests - we do not offer standalone boarding. Designed for traveling riders, this setup allows you to stay on-site with your horses in a clean, functional, and secure environment just minutes from downtown McCall. Barn Features: - Four fully enclosed 12' x 12' stalls - Rubber mats in each stall - Attached dry lot accessible from the barn - Insulated barn with electricity - Enclosed tack/feed room - Wash rack with hot and cold water - Maximum of 4 horses. Turnout Options - Guests may use: - Attached dry lot - 3-acre pasture - 0.5-acre pasture All turnout is use-at-your-own-risk. Primary fencing is post and rail. What to Bring: - Hay and feed (not provided) - Water buckets (general-use trough available) - Shavings (if desired) - Basic stall-cleaning tools. Guests are responsible for daily stall cleaning and manure disposal during their stay. Location notes: The property sits in open valley with mountain views, fenced perimeter, and ample trailer turnaround space, making it ideal for riders hauling in for trail riding, events, or extended McCall stays.",
+      "photoURLs": [],
+      "isVerified": false
+    },
+    {
       "id": "horsemotel-50cda17d3b",
       "name": "Mini Acres Farm, Ron George",
       "location": "10444 Bill Burns Road, Emmett, ID 83617",
@@ -4945,26 +4965,6 @@
       "description": "22 indoor stalls. Shavings and cleaning are included with boarding. $30/night/horse. 2 50' x 60' outdoor pens available with automatic waterer. Patrons are welcome to use wash bays, restrooms, washer and dryer, indoor and outdoor arenas. 5 RV hookups available with water and electricity. 2.8 miles from I-15. There is a large parking lot for your rigs and easy to get to while traveling. 24 hour video surveillance on stalls. Centrally located to some of the prettiest country in the state. If you are looking for a place to rest your horses and keep them safe, look no further. The staff at Snake River Arena are experienced with horse care and boarding. Let us help with your traveling needs. Reservations can be made on our website. Location notes: Horse corrals, riding arena, full RV hook-ups. Beautiful Blackfoot, Idaho. 2.8 miles from Interstate 15. Centrally located to some of the prettiest country in the state.",
       "photoURLs": ["https://www.horsemotel.com/ZP-SnakeRiverBig.jpg"],
       "isVerified": true
-    },
-    {
-      "id": "horsemotel-4efdbc72c6",
-      "name": "Warren Wagon Ranch",
-      "location": "53 Chase Drive, McCall , ID 83638",
-      "address": "53 Chase Drive, McCall , ID 83638",
-      "city": "McCall",
-      "state": "ID",
-      "country": "",
-      "latitude": 44.910116,
-      "longitude": -116.100878,
-      "hookups": ["Electric"],
-      "accommodations": ["Stalls", "Paddocks", "RV Hookups", "Wash Rack", "Lodging", "Trails"],
-      "phone": "303-324-9044",
-      "email": "warrenwagonranch@gmail.com",
-      "website": "https://www.warrenwagonranch.com/",
-      "sourceUrl": "https://www.horsemotel.com/Idaho.html",
-      "description": "Private, 4-stall barn located on the same fenced ranch property as our Warren Wagon Ranch Airbnb. It is available exclusively to registered Airbnb guests - we do not offer standalone boarding. Designed for traveling riders, this setup allows you to stay on-site with your horses in a clean, functional, and secure environment just minutes from downtown McCall. Barn Features: - Four fully enclosed 12' x 12' stalls - Rubber mats in each stall - Attached dry lot accessible from the barn - Insulated barn with electricity - Enclosed tack/feed room - Wash rack with hot and cold water - Maximum of 4 horses. Turnout Options - Guests may use: - Attached dry lot - 3-acre pasture - 0.5-acre pasture All turnout is use-at-your-own-risk. Primary fencing is post and rail. What to Bring: - Hay and feed (not provided) - Water buckets (general-use trough available) - Shavings (if desired) - Basic stall-cleaning tools. Guests are responsible for daily stall cleaning and manure disposal during their stay. Location notes: The property sits in open valley with mountain views, fenced perimeter, and ample trailer turnaround space, making it ideal for riders hauling in for trail riding, events, or extended McCall stays.",
-      "photoURLs": ["https://www.horsemotel.com/ZP-WarrenWagon1Big.jpg", "https://www.horsemotel.com/ZP-WarrenWagon2Big.jpg", "https://www.horsemotel.com/ZP-WarrenWagon3Big.jpg", "https://www.horsemotel.com/ZP-WarrenWagon4Big.jpg"],
-      "isVerified": false
     },
     {
       "id": "horsemotel-af17e9e7dc",
