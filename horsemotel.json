@@ -1,27 +1,7 @@
 {
-  "generated": "2026-12-23T17:23:51Z",
-  "count": 922,
+  "generated": "2026-12-24T17:22:10Z",
+  "count": 921,
   "listings": [
-    {
-      "id": "horsemotel-333d8635a2",
-      "name": "42°57'27.8\"N 80°53'49.5\"W",
-      "location": "42°57'27.8\"N 80°53'49.5\"W",
-      "address": "",
-      "city": "",
-      "state": "",
-      "country": "",
-      "latitude": 42.9577222222222,
-      "longitude": -80.8970833333333,
-      "hookups": [],
-      "accommodations": [],
-      "phone": "",
-      "email": "",
-      "website": "",
-      "sourceUrl": "https://www.horsemotel.com/",
-      "description": "HorseMotel.com overnight horse lodging listing. Confirm availability before arrival.",
-      "photoURLs": [],
-      "isVerified": false
-    },
     {
       "id": "horsemotel-2cc81afaa8",
       "name": "Tok Line Camp B & B, Betty Zabielski",
