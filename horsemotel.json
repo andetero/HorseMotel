@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T18:07:16Z",
-  "count": 921,
+  "generated": "2026-12-30T17:46:34Z",
+  "count": 922,
   "listings": [
     {
       "id": "horsemotel-2cc81afaa8",
@@ -3001,7 +3001,8 @@
       "sourceUrl": "https://www.horsemotel.com/Colorado.html",
       "description": "We have a 15-horse barn with in and out stalls, or three large paddocks with cover for overnight camping. Horse overnight:$25/horse/night. Overnight camping: $25/night (dry camping), $30/night with utilities. Both choices include shower and outdoor kitchen use. Plenty of room for trailers with electric and water hookups. Bunkhouse use: $75/night. Trail access on property, large covered and open riding arenas, Derby field with jumps. Hay available for purchase. Dogs allowed on leash. Location notes: From Hwy 491 west on County Rd G. Located 4 miles from Cortez. Close to Mesa Verde and Four Corners.",
       "photoURLs": ["https://www.horsemotel.com/ZP-Outlaw1Big.jpg", "https://www.horsemotel.com/ZP-Outlaw2Big.jpg", "https://www.horsemotel.com/ZP-Outlaw3Big.jpg", "https://www.horsemotel.com/ZP-Outlaw4Big.jpg", "https://www.horsemotel.com/ZP-Outlaw5Big.jpg", "https://www.horsemotel.com/ZP-Outlaw6Big.jpg"],
-      "isVerified": false
+      "isVerified": false,
+      "statusNotice": "We are closed from November 1st through May 1st."
     },
     {
       "id": "horsemotel-f2809bf87d",
@@ -11809,6 +11810,26 @@
       "isVerified": false
     },
     {
+      "id": "horsemotel-1d312109bb",
+      "name": "Foundation RV Park & Stables",
+      "location": "5927 Ellis Lake Road, Shawnee , OK 74804",
+      "address": "5927 Ellis Lake Road, Shawnee , OK 74804",
+      "city": "Shawnee",
+      "state": "OK",
+      "country": "",
+      "latitude": 35.3732058,
+      "longitude": -96.9185897,
+      "hookups": ["50A", "Electric"],
+      "accommodations": ["Stalls", "Paddocks", "RV Hookups", "Wash Rack"],
+      "phone": "848-469-1623",
+      "email": "info@i40shawneerv.com",
+      "website": "https://i40shawneerv.com/",
+      "sourceUrl": "https://www.horsemotel.com/Oklahoma.html",
+      "description": "Horse boarding on a daily or monthly basis in a peaceful ranch setting featuring rolling hills, shade trees, and a 5-acre stocked lake. The barn includes 10 box stalls and a wash rack, along with six large pens suitable for multiple horses. Guests have access to a large sand arena and expansive open acreage for horseback riding. The property has pull-through RV sites with 30 and 50-amp hookups, with easy access for large RVs. The ranch also has 24-hour video surveillance. We are located just 6 miles from the Shawnee Expo Center and immediately off I-40. Lodging is available on the ranch. Call, email, or visit our website to book your spot today! Location notes: I-40 to exit 192 (Earlsboro), head north 1/8 mile to the first gravel road on the left. Take the gravel road west 2¼ miles- Rolling Stone Stables & RV Park will be on the right. GPS systems will take you to the correct location",
+      "photoURLs": ["https://www.horsemotel.com/ZP-RollingStone1.jpg", "https://www.horsemotel.com/ZP-RollingStoneBig1.jpg", "https://www.horsemotel.com/ZP-RollingStone2.jpg", "https://www.horsemotel.com/ZP-RollingStoneBig2.jpg"],
+      "isVerified": true
+    },
+    {
       "id": "horsemotel-75777447aa",
       "name": "Guthrie, Oklahoma, Suncatcher Ranch, LLC",
       "location": "9301 S Westminster Road, Guthrie, OK 73044",
@@ -12130,26 +12151,6 @@
       "isVerified": true
     },
     {
-      "id": "horsemotel-1d312109bb",
-      "name": "Rolling Stones Stables & RV Park",
-      "location": "5927 Fountain Lake Drive, Shawnee , OK 74804",
-      "address": "5927 Fountain Lake Drive, Shawnee , OK 74804",
-      "city": "Shawnee",
-      "state": "OK",
-      "country": "",
-      "latitude": 35.3732058,
-      "longitude": -96.9185897,
-      "hookups": ["50A", "Electric"],
-      "accommodations": ["Stalls", "Paddocks", "RV Hookups", "Wash Rack"],
-      "phone": "848-469-1623",
-      "email": "info@rollingstonestablesrv.com",
-      "website": "https://rollingstonestablesrv.com/",
-      "sourceUrl": "https://www.horsemotel.com/Oklahoma.html",
-      "description": "Horse boarding on a daily or monthly basis in a peaceful ranch setting featuring rolling hills, shade trees, and a 5-acre stocked lake. The barn includes 10 box stalls and a wash rack, along with six large pens suitable for multiple horses. Guests have access to a large sand arena and expansive open acreage for horseback riding. The property has pull-through RV sites with 30 and 50-amp hookups, with easy access for large RVs. The ranch also has 24-hour video surveillance. We are located just 6 miles from the Shawnee Expo Center and immediately off I-40. Lodging is available on the ranch. Call, email, or visit our website to book your spot today! Location notes: I-40 to exit 192 (Earlsboro), head north 1/8 mile to the first gravel road on the left. Take the gravel road west 2¼ miles- Rolling Stone Stables & RV Park will be on the right. GPS systems will take you to the correct location",
-      "photoURLs": ["https://www.horsemotel.com/ZP-RollingStone1.jpg", "https://www.horsemotel.com/ZP-RollingStoneBig1.jpg", "https://www.horsemotel.com/ZP-RollingStone2.jpg", "https://www.horsemotel.com/ZP-RollingStoneBig2.jpg"],
-      "isVerified": true
-    },
-    {
       "id": "horsemotel-6ff05d566a",
       "name": "Sand Springs, Oklahoma, Circle R Horse Lodge",
       "location": "16036 W 21st street S, Sand Springs, OK 74063",
@@ -12166,6 +12167,26 @@
       "website": "",
       "sourceUrl": "https://www.horsemotel.com/A1MobilePages/A3MobileOklahomaCircleR.html",
       "description": "7 Stalls - 12' x 12', large cattle arena, smaller pens, 1 - 30 amp plug, clean water buckets, round bale hay, easy access for all trailer sizes. Hotels within 4 miles from facility. Holiday Inn Express - 918-419-2700, Hampton Inn - 918-245-8500, Tractor Supply and Atwoods for equine needs. Walmart, grocery, restaurants, Quick Trips nearby. Location notes: Located 10 minutes west of downtown Tulsa off of highway 412. Also access from highway 44, about 15 minutes. Look on google maps with address. Must come in from 21st street.",
+      "photoURLs": [],
+      "isVerified": true
+    },
+    {
+      "id": "horsemotel-6e69081ee3",
+      "name": "Shawnee, Oklahoma, Rolling Stones Stables & RV Park",
+      "location": "5927 Fountain Lake Drive, Shawnee , OK 74804",
+      "address": "5927 Fountain Lake Drive, Shawnee , OK 74804",
+      "city": "Shawnee",
+      "state": "OK",
+      "country": "",
+      "latitude": 35.3732058,
+      "longitude": -96.9185897,
+      "hookups": ["50A", "Electric"],
+      "accommodations": ["Stalls", "Paddocks", "RV Hookups", "Wash Rack"],
+      "phone": "405 318 3303",
+      "email": "tammy.burgard@gmail.com",
+      "website": "https://rollingstonestablesrv.com/",
+      "sourceUrl": "https://www.horsemotel.com/A1MobilePages/A3MobileOklahomaRollingStone.html",
+      "description": "Horse boarding on a daily or monthly basis in a peaceful ranch setting featuring rolling hills, shade trees, and a 5-acre stocked lake. The barn includes 10 box stalls and a wash rack, along with six large pens suitable for multiple horses. Guests have access to a large sand arena and expansive open acreage for horseback riding. The property has pull-through RV sites with 30 and 50-amp hookups, with easy access for large RVs. The ranch also has 24-hour video surveillance. We are located just 6 miles from the Shawnee Expo Center and immediately off I-40. Lodging is available on the ranch. Call, email, or visit our website to book your spot today! Location notes: I-40 to exit 192 (Earlsboro), head north 1/8 mile to the first gravel road on the left. Take the gravel road west 2¼ miles- Rolling Stone Stables & RV Park will be on the right. GPS systems will take you to the correct location",
       "photoURLs": [],
       "isVerified": true
     },
