@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T17:46:34Z",
-  "count": 922,
+  "generated": "2026-12-31T18:00:25Z",
+  "count": 923,
   "listings": [
     {
       "id": "horsemotel-2cc81afaa8",
@@ -184,7 +184,7 @@
     },
     {
       "id": "horsemotel-8723104e0e",
-      "name": "RED STONE BED & BARN",
+      "name": "RED STONE HORSE HOTEL",
       "location": "2401 County Highway 35, Hamilton , AL 35570",
       "address": "2401 County Highway 35, Hamilton , AL 35570",
       "city": "Hamilton",
@@ -193,13 +193,13 @@
       "latitude": 34.0845172,
       "longitude": -88.020028,
       "hookups": ["Electric"],
-      "accommodations": ["Stalls", "Paddocks", "RV Hookups", "Lodging"],
-      "phone": "Terry (owner) - 850-225-0302 or Dani - 281-846-8039",
+      "accommodations": ["Stalls", "Paddocks", "RV Hookups"],
+      "phone": "Terry (owner) - 850-225-0302",
       "email": "redstoneranch@mail.com",
       "website": "",
       "sourceUrl": "https://www.horsemotel.com/Alabama.html",
-      "description": "For our equine guests: Pasture boarding, Stall boarding (2 barns, 11 stalls), RV hook-ups, round pen. Hay available. For our people guests: We also have a Bed & Breakfast on the premises should you also need a little pampering. Owner is an endurance competitor and understands cross country travel as well as the need for travel breaks. We cater to, and ensure, a restful and pampered experience for your equine. Please also let us know if you need any additional services (farrier, vet, etc.) and we will take care of arranging that for you. Please email, text or call Terry (owner) at 850-225-0302 or Dani at 281-846-8039 for reservations. Location notes: Near I-22, perfect overnight stop to rest & recharge.",
-      "photoURLs": ["https://www.horsemotel.com/ZP-RedStone1Big.jpg", "https://www.horsemotel.com/ZP-RedStone2Big.jpg", "https://www.horsemotel.com/ZP-RedStone3Big.jpg", "https://www.horsemotel.com/ZP-RedStone4Big.jpg", "https://www.horsemotel.com/ZP-RedStone5Big.jpg", "https://www.horsemotel.com/ZP-RedStone6Big.jpg"],
+      "description": "For our equine guests: Pasture boarding, Stall boarding (2 barns, 11 stalls), RV hook-ups, round pen. Hay available. Owner is an endurance competitor and understands cross country travel as well as the need for travel breaks. We have a horseshoe driveway. Pull in, pull out, no backing up. If you don’t wish to utilize a hook-up, lodging is nearby. We cater to, and ensure, a restful and pampered experience for your equine. Please also let us know if you need any additional services (farrier, vet, etc.) and we will take care of arranging that for you. Please email, text or call Terry (owner) at 850-225-0302 for reservations. Location notes: Near I-22, perfect overnight stop to rest & recharge.",
+      "photoURLs": ["https://www.horsemotel.com/ZP-RedStone1Big.jpg", "https://www.horsemotel.com/ZP-RedStone5Big.jpg", "https://www.horsemotel.com/ZP-RedStone3Big.jpg", "https://www.horsemotel.com/ZP-RedStone4Big.jpg", "https://www.horsemotel.com/ZP-RedStone7Big.jpg", "https://www.horsemotel.com/ZP-RedStone6Big.jpg"],
       "isVerified": false
     },
     {
@@ -8509,6 +8509,26 @@
       "isVerified": false
     },
     {
+      "id": "horsemotel-323c1f737f",
+      "name": "Best Little Horsehouse in Montana",
+      "location": "43 Frog Pond Lane, Kalispell, MT 59901",
+      "address": "43 Frog Pond Lane, Kalispell, MT 59901",
+      "city": "Kalispell",
+      "state": "MT",
+      "country": "",
+      "latitude": 48.1253268,
+      "longitude": -114.2998921,
+      "hookups": ["Water"],
+      "accommodations": ["Paddocks", "RV Hookups"],
+      "phone": "406-309-2394",
+      "email": "bestlittlehorsehouse@outlook.com",
+      "website": "",
+      "sourceUrl": "https://www.horsemotel.com/Montana.html",
+      "description": "At this time we have uncovered 12x12 or 12x24 outdoor panel pens only. Daily cleaning. Parking available for your trailer. Water available. Will feed with your hay, or will prvide 50-50 blend for extra charge. $30 night, $40 w/hay. Photos forthcoming. Limit 5 nights maximum. Location notes: Flathead Valley, MT",
+      "photoURLs": [],
+      "isVerified": false
+    },
+    {
       "id": "horsemotel-aec2fe0f37",
       "name": "Cornerstone Equine, LLC",
       "location": "787 Storm View Road, Butte, MT 59701",
@@ -11670,6 +11690,26 @@
       "isVerified": true
     },
     {
+      "id": "horsemotel-6ff05d566a",
+      "name": "Circle R Horse Lodge, Cindy Ruprecht",
+      "location": "16036 W 21st street S, Sand Springs, OK 74063",
+      "address": "16036 W 21st street S, Sand Springs, OK 74063",
+      "city": "Sand Springs",
+      "state": "OK",
+      "country": "",
+      "latitude": 36.1338054,
+      "longitude": -96.1724874,
+      "hookups": ["30A"],
+      "accommodations": ["Stalls", "Paddocks", "RV Hookups"],
+      "phone": "918-636-2899",
+      "email": "cindydruprecht@gmail.com",
+      "website": "",
+      "sourceUrl": "https://www.horsemotel.com/Oklahoma.html",
+      "description": "7 Stalls - 12' x 12', large cattle arena, smaller pens, 1 - 30 amp plug, clean water buckets, round bale hay, easy access for all trailer sizes. Hotels within 4 miles from facility. Holiday Inn Express - 918-419-2700, Hampton Inn - 918-245-8500, Tractor Supply and Atwoods for equine needs. Walmart, grocery, restaurants, Quick Trips nearby. Location notes: Located 10 minutes west of downtown Tulsa off of highway 412. Also access from highway 44, about 15 minutes. Look on google maps with address. Must come in from 21st street.",
+      "photoURLs": ["https://www.horsemotel.com/ZP-CircleR8Big.jpg", "https://www.horsemotel.com/ZP-CircleR2Big.jpg", "https://www.horsemotel.com/ZP-CircleR3Big.jpg", "https://www.horsemotel.com/ZP-CircleR4Big.jpg", "https://www.horsemotel.com/ZP-CircleR5Big.jpg", "https://www.horsemotel.com/ZP-CircleR6Big.jpg", "https://www.horsemotel.com/ZP-CircleR7Big.jpg"],
+      "isVerified": true
+    },
+    {
       "id": "horsemotel-9284ff11a5",
       "name": "Cowboy Town Stalls & Rv, Joe Waldman",
       "location": "8551 S Midwest Blvd., Guthrie , OK 73044",
@@ -12147,26 +12187,6 @@
       "website": "",
       "sourceUrl": "https://www.horsemotel.com/A1MobilePages/A3MobileOklahomaRockinA.html",
       "description": "We have 9 indoor stalls with runs - pipe rail. We also have 2 large STUD stalls with attached pens. We can offer up to 22 stalls if only needing individual stalls without the runs, a large round pen and we have several pens to handle cattle, exotics and others. We also offer large paddocks as well, (3) for those that prefer to keep their horses together and not stalled. You can also utilize the small indoor riding arena to let horses run, stretch and roll. Pricing: Inside single 12' x 12' stall, bedding water buckets and hay, $30/night - Inside 12' x 12' stall with 12' x 16' runs with bedding, water and hay, $40/night - Outside paddock with water & hay, $20/night - RV Hookup: Water and electric $15/night. We will have RV plugs available - We accept arrivals ANYTIME!! We want to accommodate our transporters as we know how essential it is to have a place to roll in at ANY time. We are big rig friendly and will help with any accommodations. We are located 15 minutes from Ada and Sulphur, OK. Ada offers amazing hotels, restaurants and feed stores. We have a list of local vets we are happy to share as well. We also offer short term boarding for events that are held in the Ada area. Location notes: We are 4 miles north of Roff, OK to County Road 1610, then turn west and go 1/2 mile. We have a large cattle guard and we have a large gate to be big rig accessible.",
-      "photoURLs": [],
-      "isVerified": true
-    },
-    {
-      "id": "horsemotel-6ff05d566a",
-      "name": "Sand Springs, Oklahoma, Circle R Horse Lodge",
-      "location": "16036 W 21st street S, Sand Springs, OK 74063",
-      "address": "16036 W 21st street S, Sand Springs, OK 74063",
-      "city": "Sand Springs",
-      "state": "OK",
-      "country": "",
-      "latitude": 36.1338054,
-      "longitude": -96.1724874,
-      "hookups": ["30A"],
-      "accommodations": ["Stalls", "Paddocks", "RV Hookups"],
-      "phone": "918-636-2899",
-      "email": "cindydruprecht@gmail.com",
-      "website": "",
-      "sourceUrl": "https://www.horsemotel.com/A1MobilePages/A3MobileOklahomaCircleR.html",
-      "description": "7 Stalls - 12' x 12', large cattle arena, smaller pens, 1 - 30 amp plug, clean water buckets, round bale hay, easy access for all trailer sizes. Hotels within 4 miles from facility. Holiday Inn Express - 918-419-2700, Hampton Inn - 918-245-8500, Tractor Supply and Atwoods for equine needs. Walmart, grocery, restaurants, Quick Trips nearby. Location notes: Located 10 minutes west of downtown Tulsa off of highway 412. Also access from highway 44, about 15 minutes. Look on google maps with address. Must come in from 21st street.",
       "photoURLs": [],
       "isVerified": true
     },
@@ -17007,7 +17027,7 @@
       "email": "",
       "website": "",
       "sourceUrl": "https://www.horsemotel.com/Virginia.html",
-      "description": "We are a 30.5 acre horse farm in scenic SW Virginia. We have six grass pasture paddocks with county water in water troughs as follows : one 2.5 acres with a four horse run in shed with rubber matts, one 3 acres, one 2 acres, one 1.5 acres, one 1/2 acre and one 1/8 th acre .A good stand of grass in our paddocks with water troughs. A 60 ft. oak board round pen. Seven stalls with lights, sliding doors, rubber mats, bedding, bars on windows, Two 5 gal water buckets, one feed bucket . Insulated outside walls with lights. $45. for 1 horse stall , $50. for Mare & Foal stall. Our farm has an easy access entrance for transports and campers. Paddocks are $35.00 a horse or mule per day. $35.00 per night for a camper /truck /live-in trailer electric hook up. Equine travelers without horses with a Live In trailer are welcome to layover for the night for $ 40.00. We can accommodate up to three RV & live-in Trailer electric hook ups a night. There is no charge for horse trailer parking while at a local motel. We can accommodate 20 polo ponies in our nice grass paddocks on the same day/night. Current coggins and health papers on all horses are required with a short release of liability. We are a friendly, clean and ethical farm. Call for reservations. Location notes: Located in Bristol, VA 4 miles from exits 5 and 7 on Interstate 81. Exit 7 has a Super Walmart, Sams Club, Dollar Tree, Tractor Supply, Motel 6, Marriott, Holiday Inn, Outback Steak House, O'Charley's Restaurant and a Perkins Family Restaurant. We are 2 hours driving from Roanoke,VA, Knoxville,TN, and Asheville, NC. Traveling South take exit 7. Traveling North take Exit 5. We have plenty of room to park. Security with legal armed live in Owner and locked gate at night. Have a safe trip.",
+      "description": "We are a 30.5 acre horse farm in scenic SW Virginia. We have six grass pasture paddocks with county water in water troughs as follows : one 2.5 acres with a four horse run in shed with rubber matts, one 3 acres, one 2 acres, one 1.5 acres, one 1/2 acre and one 1/8 th acre .A good stand of grass in our paddocks with water troughs. A 60 ft. oak board round pen. Seven stalls with lights, sliding doors, rubber mats, bedding, bars on windows, Two 5 gal water buckets, one feed bucket . Insulated outside walls with lights. $45. for 1 horse stall , $50. for Mare & Foal stall. Our farm has an easy access entrance for transports and campers. Paddocks are $35.00 a horse or mule per day. $45.00 per night for a camper /truck /live-in trailer electric hook up. Equine travelers without horses with a Live In trailer are welcome to layover for the night for $ 40.00. We can accommodate up to three RV & live-in Trailer electric hook ups a night. There is no charge for horse trailer parking while at a local motel. We can accommodate 20 polo ponies in our nice grass paddocks on the same day/night. Current coggins and health papers on all horses are required with a short release of liability. We are a friendly, clean and ethical farm. Call for reservations. Location notes: Located in Bristol, VA 4 miles from exits 5 and 7 on Interstate 81. Exit 7 has a Super Walmart, Sams Club, Dollar Tree, Tractor Supply, Motel 6, Marriott, Holiday Inn, Outback Steak House, O'Charley's Restaurant and a Perkins Family Restaurant. We are 2 hours driving from Roanoke,VA, Knoxville,TN, and Asheville, NC. Traveling South take exit 7. Traveling North take Exit 5. We have plenty of room to park. Security with legal armed live in Owner and locked gate at night. Have a safe trip.",
       "photoURLs": ["https://www.horsemotel.com/ZP-GooseCreek2Big.jpg", "https://www.horsemotel.com/ZP-GooseCreek5Big.jpg", "https://www.horsemotel.com/ZP-GooseCreek3Big.jpg", "https://www.horsemotel.com/ZP-GooseCreek6Big.jpg"],
       "isVerified": true
     },
